@@ -1,0 +1,13 @@
+# Core Torch (CPU version)
+torch==2.1.2
+torchaudio==2.1.2
+torchvision==0.16.2
+
+# NVIDIA NeMo TTS (stable version)
+nemo_toolkit[tts]==1.23.0
+
+# Audio saving
+soundfile==0.12.1
+
+# Env management
+python-dotenv==1.0.1
